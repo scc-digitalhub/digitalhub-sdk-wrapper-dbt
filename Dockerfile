@@ -6,15 +6,11 @@ FROM python:3.12
 # Repo info
 LABEL org.opencontainers.image.source=https://github.com/scc-digitalhub/digitalhub-sdk-wrapper-dbt
 
-ARG ver_sdk=0.16.1b4
-ARG ver_dbt=0.16.1b4
-
 # Set working dir
 WORKDIR /app/
 
 # Install runtime and requirements
-RUN python -m pip install "digitalhub[pandas]==${ver_sdk}" \
-                          "digitalhub_runtime_dbt[local]==${ver_dbt}"
+RUN python -m pip install "digitalhub-installer[localdbt]>=0.16.1b4, <0.17"
 
 # Copy wrapper and set entry point
 COPY wrapper.py /app/
