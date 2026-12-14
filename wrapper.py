@@ -4,8 +4,7 @@
 import os
 
 import digitalhub as dh
-from digitalhub.runtimes.enums import RuntimeEnvVar
-from digitalhub.utils.logger.logger import get_logger
+from digitalhub.plugins import RuntimeEnvVar, get_logger
 
 logger = get_logger(__file__)
 
