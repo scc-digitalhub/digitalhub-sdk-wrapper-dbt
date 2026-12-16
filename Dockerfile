@@ -10,7 +10,7 @@ LABEL org.opencontainers.image.source=https://github.com/scc-digitalhub/digitalh
 WORKDIR /app/
 
 # Install runtime and requirements
-RUN python -m pip install "digitalhub-installer[localdbt]>=0.16.1b4, <0.17"
+RUN python -m pip install "digitalhub-installer[localdbt]>=0.16.2b0, <0.17"
 
 # Copy wrapper and set entry point
 COPY wrapper.py /app/
